@@ -1,7 +1,7 @@
 # Niflheim — servidor de Ragnarok Online em produção
 
-> Repositório-vitrine: este README descreve o projeto e a minha atuação nele.
-> O código-fonte é privado; aqui não há código, credenciais nem dados do servidor.
+> Servidor em operação construído e mantido por uma equipe pequena — este
+> repositório apresenta o projeto, a arquitetura e a minha atuação nele.
 
 ## O que é
 
